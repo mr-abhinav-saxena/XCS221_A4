@@ -1,12 +1,13 @@
 from util import manhattanDistance
 from game import Directions
 import random, util
+from collections import defaultdict #Added by Abhinav Saxena
 
 from game import Agent
 # BEGIN_HIDE
 # END_HIDE
 
-class ReflexAgent(Agent):
+class ReflexAgent(Agent): 
   """
     A reflex agent chooses an action at each choice point by examining
     its alternatives via a state evaluation function.
@@ -166,6 +167,62 @@ class MinimaxAgent(MultiAgentSearchAgent):
     """
     pass
     # ### START CODE HERE ###
+    num_agents = gameState.getNumAgents()
+
+    # Define value of state for an agent at a certain depth
+    def value(state, agent_index, depth):
+        # Base Case: Check for terminal state
+        if state.isWin() or state.isLose() or depth == 0:
+            return self.evaluationFunction(state)
+        # Recursive Case: Get max / min value based on agent type
+        else:
+            if agent_index == 0:  # Pacman (maximizing agent)
+                return max_value(state, agent_index, depth)
+            else:  # Ghosts (minimizing agents)
+                return min_value(state, agent_index, depth)
+
+    def max_value(state, agent_index, depth):
+        v = float('-inf')
+        next_agent_index = (agent_index + 1) % num_agents
+        for action in state.getLegalActions(agent_index):
+            successor_state = state.generateSuccessor(agent_index, action)
+            # No need to decrease depth because current agent is Pacman (not the last ghost)
+            v = max(v, value(successor_state, next_agent_index, depth))
+        return v
+    
+    def min_value(state, agent_index, depth):
+        v = float('inf')
+        next_agent_index = (agent_index + 1) % num_agents
+        for action in state.getLegalActions(agent_index):
+            successor_state = state.generateSuccessor(agent_index, action)
+            # Decrease depth only after all agents have played (i.e. next agent is again Pacman)
+            v = min(v, value(successor_state, next_agent_index, depth - (1 if next_agent_index == 0 else 0)))
+        return v
+    
+    score_action_map = defaultdict(list)
+    for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+        successor_state = gameState.generateSuccessor(0, action)
+        score = value(successor_state, 1, self.depth)  # Next agent is first ghost with index 1
+        score_action_map[score].append(action)
+    # Get the best score and corresponding actions
+    best_score = max(score_action_map.keys())
+    best_actions = score_action_map[best_score]
+    #print(f'Score for depth {self.depth}: {best_score}')
+    return random.choice(best_actions) # Return one of the best actions, if multiple
+
+
+
+    #best_score = float('-inf')
+    #best_action = []
+    #for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+    #    successor_state = gameState.generateSuccessor(0, action)
+    #    score = value(successor_state, 1, self.depth)  # Next agent is first ghost with index 1
+    #    if score > best_score:
+    #        best_score = score
+    #        best_action = action       
+    #print(f'Score for depth {self.depth}: {best_score}')
+    #return best_action # Return first best action
+    
     # ### END CODE HERE ###
 
 ######################################################################################
@@ -182,6 +239,71 @@ class AlphaBetaAgent(MultiAgentSearchAgent):
     """
     pass
     # ### START CODE HERE ###
+    num_agents = gameState.getNumAgents()
+
+    # Define value of state for an agent at a certain depth with alpha-beta pruning
+    def value(state, agent_index, depth, alpha, beta):
+        # Base Case: Check for terminal state
+        if state.isWin() or state.isLose() or depth == 0:
+            return self.evaluationFunction(state)
+        # Recursive Case: Get max / min value based on agent type
+        else:
+            if agent_index == 0:  # Pacman (maximizing agent)
+                return max_value(state, agent_index, depth, alpha, beta)
+            else:  # Ghosts (minimizing agents)
+                return min_value(state, agent_index, depth, alpha, beta)
+            
+    def max_value(state, agent_index, depth, alpha, beta):
+        v = float('-inf')
+        next_agent_index = (agent_index + 1) % num_agents
+        for action in state.getLegalActions(agent_index):
+            successor_state = state.generateSuccessor(agent_index, action)
+            # No need to decrease depth because current agent is Pacman (not the last ghost)
+            v = max(v, value(successor_state, next_agent_index, depth, alpha, beta))
+            # Beta is min (top to current state) of upper bounds of minimizing player
+            # If value of current state for an action by agent is greater than beta, no need to explore further
+            if v > beta: 
+                return v  # Beta cut-off
+            alpha = max(alpha, v) # Update alpha (alpha is lower bound of maximizing player)
+        return v
+
+    def min_value(state, agent_index, depth, alpha, beta):
+        v = float('inf')
+        next_agent_index = (agent_index + 1) % num_agents
+        for action in state.getLegalActions(agent_index):
+            successor_state = state.generateSuccessor(agent_index, action)
+            # Decrease depth only after all agents have played (i.e. next agent is again Pacman)
+            v = min(v, value(successor_state, next_agent_index, depth - (1 if next_agent_index == 0 else 0), alpha, beta))
+            # Alpha is max (top to current state) of lower bounds of maximizing player
+            # If value of current state for an action by agent is less than alpha, no need to explore further
+            if v < alpha:
+                return v  # Alpha cut-off
+            beta = min(beta, v) # Update beta (beta is upper bound of minimizing player)
+        return v
+    
+
+    score_action_map = defaultdict(list)
+    for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+        successor_state = gameState.generateSuccessor(0, action)
+        score = value(successor_state, 1, self.depth, alpha=float("-inf"), beta=float("inf"))  # Next agent is first ghost with index 1
+        score_action_map[score].append(action)
+    # Get the best score and corresponding actions
+    best_score = max(score_action_map.keys())
+    best_actions = score_action_map[best_score]
+    #print(f'Score for depth {self.depth}: {best_score}')
+    return random.choice(best_actions) # Return one of the best actions, if multiple
+    
+    #best_score = float('-inf')
+    #best_action = []
+    #for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+    #    successor_state = gameState.generateSuccessor(0, action)
+    #    score = value(successor_state, 1, self.depth, alpha=float("-inf"), beta=float("inf"))  # Next agent is first ghost with index 1
+    #    if score > best_score:
+    #        best_score = score
+    #        best_action = action
+    #print(f'Score for depth {self.depth}: {best_score}')
+    #return best_action # Return first best action
+  
     # ### END CODE HERE ###
 
 ######################################################################################
@@ -201,6 +323,63 @@ class ExpectimaxAgent(MultiAgentSearchAgent):
     """
     pass
     # ### START CODE HERE ###
+    num_agents = gameState.getNumAgents()
+
+    # Define value of state for an agent at a certain depth
+    def value(state, agent_index, depth):
+        # Base Case: Check for terminal state
+        if state.isWin() or state.isLose() or depth == 0:
+            return self.evaluationFunction(state)
+        # Recursive Case: Get max / expected value based on agent type
+        else:
+            if agent_index == 0:  # Pacman (maximizing agent)
+                return max_value(state, agent_index, depth)
+            else:  # Ghosts (random agents)
+                return exp_value(state, agent_index, depth)
+            
+    def max_value(state, agent_index, depth):
+        v = float('-inf')
+        next_agent_index = (agent_index + 1) % num_agents
+        for action in state.getLegalActions(agent_index):
+            successor_state = state.generateSuccessor(agent_index, action)
+            # No need to decrease depth because current agent is Pacman (not the last ghost)
+            v = max(v, value(successor_state, next_agent_index, depth))
+        return v
+    
+    def exp_value(state, agent_index, depth):
+        v = 0
+        next_agent_index = (agent_index + 1) % num_agents
+        legal_actions = state.getLegalActions(agent_index)
+        prob = 1 / len(legal_actions) if legal_actions else 0  # Uniform probability
+        for action in legal_actions:
+            successor_state = state.generateSuccessor(agent_index, action)
+            # Decrease depth only after all agents have played (i.e. next agent is again Pacman)
+            v += prob * value(successor_state, next_agent_index, depth - (1 if next_agent_index == 0 else 0))
+        return v
+    
+    score_action_map = defaultdict(list)
+    for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+        successor_state = gameState.generateSuccessor(0, action)
+        score = value(successor_state, 1, self.depth)  # Next agent is first ghost with index 1
+        score_action_map[score].append(action)
+    # Get the best score and corresponding actions
+    best_score = max(score_action_map.keys())
+    best_actions = score_action_map[best_score]
+    #print(f'Score for depth {self.depth}: {best_score}')
+    return random.choice(best_actions) # Return one of the best actions, if multiple
+
+
+    #best_score = float('-inf')
+    #best_action = []
+    #for action in gameState.getLegalActions(0):  # Pacman is agent with index 0
+    #    successor_state = gameState.generateSuccessor(0, action)
+    #    score = value(successor_state, 1, self.depth)  # Next agent is first ghost with index 1
+    #    if score > best_score:
+    #        best_score = score
+    #        best_action.append(action)
+    #print(f'Score for depth {self.depth}: {best_score}')
+    #return best_action # Return first best action
+    
     # ### END CODE HERE ###
 
 ######################################################################################
@@ -214,6 +393,78 @@ def betterEvaluationFunction(currentGameState):
   """
   pass
   # ### START CODE HERE ###
+
+  # Notes:
+  # Time Penalty: Each move reduces score by 1 point (handled by original score)
+  # Food: 10 points for each food pellet eaten (handled by original score)
+  # Win: 500 points for winning (handled by original score)
+  # Lose: -500 points for losing (handled by original score)
+  # Eat Ghost: 200 points for eating a scared ghost (handled by original score)
+  # Eat Capsule: 50 points for eating a capsule (handled by original score)
+  #SCARED_TIME = 40    # Moves ghosts are scared
+  #COLLISION_TOLERANCE = 0.7 # How close ghosts must be to Pacman to kill
+  #TIME_PENALTY = 1 # Number of points lost each round
+  # Total Food in smallClassic game = 18*5 - 26 - 2 = 62
+
+  # Useful information we can extract from a GameState (pacman.py)
+  #ghost_states = currentGameState.getGhostStates()
+  #pacman_state = currentGameState.getPacmanState()
+
+  #pacman_positions = currentGameState.getPacmanPosition()
+  #ghost_positions = [ghost.getPosition() for ghost in ghost_states]
+  
+  #ghost_states = currentGameState.getGhostStates()
+  #pacman_state = currentGameState.getPacmanState()
+  #scared_times = [ghostState.scaredTimer for ghostState in ghost_states]
+
+  original_score = currentGameState.getScore()
+
+  pacman_position = currentGameState.getPacmanPosition()
+  food_grid = currentGameState.getFood()
+  food_list = food_grid.asList()
+  remaining_food = len(food_list)
+  capsule_list = currentGameState.getCapsules()
+  remaining_capsules = len(capsule_list)
+  ghost_states = currentGameState.getGhostStates()
+
+  closest_food_dist = min([manhattanDistance(pacman_position, food) for food in food_list], default=0)
+  closest_ghost_dist = min([manhattanDistance(pacman_position, ghost.getPosition()) for ghost in ghost_states], default=0)
+  closest_capsule_dist = min([manhattanDistance(pacman_position, capsule) for capsule in capsule_list], default=0)
+  
+  remaining_moves_of_scared_ghost = 5 # Threshold for scared moves
+  
+  # If scared time is left, eat ghosts
+  def eat_ghosts(ghost_states, pacman_position, closest_ghost_dist):
+    scaredghost_dist_map = {}
+    for ghost in ghost_states:
+        if ghost.scaredTimer > remaining_moves_of_scared_ghost:
+          dist = manhattanDistance(pacman_position, ghost.getPosition())
+          scaredghost_dist_map[ghost] = dist
+    # Eat closest scared ghost
+    if scaredghost_dist_map: # There is at least one scared ghost
+        # Return closed scared ghost distance
+        closest_scared_ghost_distance = min(scaredghost_dist_map.values())
+        return 200 / (closest_scared_ghost_distance + 1)
+    else:
+        return -3.3 / (closest_ghost_dist + 1)  # Avoid non-scared ghosts
+
+  
+  # Modified score calculation
+
+  modified_score = 0.4 * original_score + 10 / (closest_food_dist + 1) + 60 / (closest_capsule_dist + 1) + eat_ghosts(ghost_states, pacman_position, closest_ghost_dist) + (62*10) / (remaining_food + 1) + (2*50) / (remaining_capsules + 1)
+
+  #modified_score = original_score + (
+  #                                  10 / (closest_food_dist + 1)
+  #                                  + 85 / (closest_capsule_dist + 1) # (75, 1558, 46, 92) (90, 1580, 47, 92) (100, 1542, 44, 88)
+  #                                  + 200 * (ghost_states[0].scaredTimer > remaining_moves_of_scared_ghost) * (ghost_states[1].scaredTimer > remaining_moves_of_scared_ghost) * (1/(closest_ghost_dist + 1)) # When both ghosts are scared
+  #                                  + 200 * (ghost_states[0].scaredTimer > remaining_moves_of_scared_ghost) * (ghost_states[1].scaredTimer <= remaining_moves_of_scared_ghost) * (1/(manhattanDistance(pacman_position, ghost_states[0].getPosition()) + 1)) # When first ghost is scared
+  #                                  + 200 * (ghost_states[0].scaredTimer <= remaining_moves_of_scared_ghost) * (ghost_states[1].scaredTimer > remaining_moves_of_scared_ghost) * (1/(manhattanDistance(pacman_position, ghost_states[1].getPosition()) + 1)) # When second ghost is scared                                    
+  #                                  - 4 * (ghost_states[0].scaredTimer <= remaining_moves_of_scared_ghost) * (ghost_states[1].scaredTimer <= remaining_moves_of_scared_ghost)  / (closest_ghost_dist + 1) # When both ghosts are not scared
+  #                                  + (62*10) / (remaining_food + 1)
+  #                                  + (2*50) / (remaining_capsules + 1)
+  #)
+
+  return modified_score
   # ### END CODE HERE ###
 
 # Abbreviation

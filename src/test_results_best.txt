@@ -1,0 +1,72 @@
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.1, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1009.05, Win Rate: 75.0%, Wins: 15, Average Win Score: 1407.5333333333333, Std Dev Win Score: 173.5560876361171
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.2, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1261.35, Win Rate: 80.0%, Wins: 16, Average Win Score: 1543.4375, Std Dev Win Score: 128.95928075850145
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.3, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1480.0, Win Rate: 85.0%, Wins: 17, Average Win Score: 1667.764705882353, Std Dev Win Score: 90.08723185091523
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1655.25, Win Rate: 95.0%, Wins: 19, Average Win Score: 1708.421052631579, Std Dev Win Score: 79.1822121103057
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.5, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1499.75, Win Rate: 85.0%, Wins: 17, Average Win Score: 1664.7058823529412, Std Dev Win Score: 125.67126336591895
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.6, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1647.05, Win Rate: 95.0%, Wins: 19, Average Win Score: 1700.7894736842106, Std Dev Win Score: 73.80741579298642
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.7, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1559.65, Win Rate: 90.0%, Wins: 18, Average Win Score: 1663.7777777777778, Std Dev Win Score: 146.17932501461482
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.8, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1556.6, Win Rate: 90.0%, Wins: 18, Average Win Score: 1660.388888888889, Std Dev Win Score: 129.27109279378266
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.9, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1478.25, Win Rate: 80.0%, Wins: 16, Average Win Score: 1713.875, Std Dev Win Score: 71.11687124023385
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.0, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1513.75, Win Rate: 85.0%, Wins: 17, Average Win Score: 1664.1764705882354, Std Dev Win Score: 131.04343029254605
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.1, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1513.75, Win Rate: 85.0%, Wins: 17, Average Win Score: 1664.1764705882354, Std Dev Win Score: 131.04343029254605
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.2, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.1, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1558.75, Win Rate: 90.0%, Wins: 18, Average Win Score: 1664.3333333333333, Std Dev Win Score: 113.34950864962367
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.2, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.3, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.5, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.6, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.7, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.8, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 0.9, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.0, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.1, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+
+Parameters: {'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -4, 'wt_original': 1.2, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1545.4, Win Rate: 90.0%, Wins: 18, Average Win Score: 1676.3333333333333, Std Dev Win Score: 126.75216412791978
+

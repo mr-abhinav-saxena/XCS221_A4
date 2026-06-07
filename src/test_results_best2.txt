@@ -1,0 +1,42 @@
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1648.0, Win Rate: 95.0%, Wins: 19, Average Win Score: 1702.5263157894738, Std Dev Win Score: 85.45566312486729
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.1, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1648.0, Win Rate: 95.0%, Wins: 19, Average Win Score: 1702.5263157894738, Std Dev Win Score: 85.45566312486729
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.2, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1713.95, Win Rate: 100.0%, Wins: 20, Average Win Score: 1713.95, Std Dev Win Score: 77.4031491607415
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.3, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1713.95, Win Rate: 100.0%, Wins: 20, Average Win Score: 1713.95, Std Dev Win Score: 77.4031491607415
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.4, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1713.95, Win Rate: 100.0%, Wins: 20, Average Win Score: 1713.95, Std Dev Win Score: 77.4031491607415
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.5, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1584.25, Win Rate: 90.0%, Wins: 18, Average Win Score: 1684.3333333333333, Std Dev Win Score: 91.08603991099112
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.6, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1566.0, Win Rate: 90.0%, Wins: 18, Average Win Score: 1695.0, Std Dev Win Score: 110.7685274194194
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.1, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.2, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.3, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.4, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.5, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
+Parameters: {'remaining_moves_of_scared_ghost': 6, 'wt_closest_scared_ghost_dist': 200, 'wt_closest_ghost_dist': -3.6, 'wt_original': 0.4, 'wt_closest_food_dist': 10, 'wt_closest_capsule_dist': 50, 'wt_remaining_food': 620, 'wt_remaining_capsules': 100}
+Average Score: 1577.55, Win Rate: 90.0%, Wins: 18, Average Win Score: 1688.0, Std Dev Win Score: 93.73188713915167
+
